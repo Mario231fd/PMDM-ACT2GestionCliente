@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestor de Clientes</string>
+
+    <!-- MainActivity -->
+    <string name="buscar_hint">Buscar por nombre o email…</string>
+    <string name="total_clientes">Total de clientes: %1$d</string>
+    <string name="resultados_busqueda">Resultados: %1$d de %2$d</string>
+    <string name="sin_clientes">No hay clientes registrados\n\nToca el botón + para agregar uno</string>
+    <string name="agregar_cliente">Agregar cliente</string>
+
+    <!-- FormularioClienteActivity -->
+    <string name="nuevo_cliente">Nuevo Cliente</string>
+    <string name="editar_cliente">Editar Cliente</string>
+    <string name="datos_cliente">Datos del Cliente</string>
+    <string name="nombre_hint">Nombre completo</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="telefono_hint">Teléfono</string>
+    <string name="telefono_helper">Mínimo 9 dígitos</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_actualizar">Actualizar</string>
+    <string name="btn_cancelar">Cancelar</string>
+
+    <!-- Validaciones -->
+    <string name="error_nombre_vacio">El nombre es obligatorio</string>
+    <string name="error_nombre_corto">El nombre debe tener al menos 2 caracteres</string>
+    <string name="error_email_vacio">El email es obligatorio</string>
+    <string name="error_email_invalido">Formato de email inválido</string>
+    <string name="error_telefono_vacio">El teléfono es obligatorio</string>
+    <string name="error_telefono_corto">El teléfono debe tener al menos 9 dígitos</string>
+    <string name="error_telefono_invalido">El teléfono solo puede contener números y símbolos +()-</string>
+
+    <!-- Mensajes -->
+    <string name="cliente_agregado">Cliente agregado correctamente</string>
+    <string name="cliente_actualizado">Cliente actualizado correctamente</string>
+    <string name="cliente_eliminado">Cliente eliminado correctamente</string>
+    <string name="error_agregar">Error al agregar el cliente</string>
+    <string name="error_actualizar">Error al actualizar el cliente</string>
+    <string name="error_eliminar">Error al eliminar el cliente</string>
+
+    <!-- Diálogos -->
+    <string name="titulo_eliminar">Eliminar Cliente</string>
+    <string name="mensaje_eliminar">¿Estás seguro de que deseas eliminar a %1$s?</string>
+    <string name="titulo_descartar">Descartar cambios</string>
+    <string name="mensaje_descartar">¿Estás seguro de que deseas salir sin guardar?</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="btn_salir">Salir</string>
+    <string name="btn_aceptar">Aceptar</string>
+</resources>

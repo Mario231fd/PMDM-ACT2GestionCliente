@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Estilo para AlertDialog personalizado -->
+    <style name="AlertDialogCustom" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorOnSurface">#212121</item>
+        <item name="alertDialogStyle">@style/MaterialAlertDialog.Custom</item>
+    </style>
+
+    <style name="MaterialAlertDialog.Custom" parent="MaterialAlertDialog.MaterialComponents">
+        <item name="shapeAppearance">@style/ShapeAppearance.Custom.Dialog</item>
+    </style>
+
+    <style name="ShapeAppearance.Custom.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>
